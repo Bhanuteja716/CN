@@ -1,0 +1,75 @@
+Question 3
+Correct
+MCQ
+| 1 Mark
+A user starts browsing a webpage hosted at a remote server. The browser opens a single TCP connection to fetch the entire webpage from the server. The webpage consists of a top-level index page with multiple embedded image objects. Assume that all caches (e.g., DNS cache, browser cache) are all initially empty. The following packets leave the user's computer in some order.
+
+(i) HTTP GET request for the index page
+(ii) DNS request to resolve the web server's name to its IP address
+(iii) HTTP GET request for an image object
+(iv) TCP SYN to open a connection to the web server
+
+Which one of the following is the CORRECT chronological order (earliest in time to latest) of the packets leaving the computer ?
+A (iv), (ii), (iii), (i)
+B (ii), (iv), (iii), (i)
+C (ii), (iv), (i), (iii) -Ans
+D (iv), (ii), (i), (iii)
+GATE CSE 2024 SET-1   Computer Network
+
+Question 8
+Correct
+MCQ
+| 1 Mark
+Which of the following protocol pairs can be used to send and retrieve e-mails (in that order)?
+A IMAP POP3
+B SMTP, POP3 -ANS
+C SMTP, MIME
+D IMAP, SMTP
+GATE CSE 2019   Computer Network
+
+Question 14
+Correct
+MCQ
+| 1 Mark
+Which of the following is/are example(s) of stateful application layer protocols?
+(i) HTTP
+(ii) FTP
+(iii) TCP
+(iv) POP3
+A (i) and(ii)only
+B (ii) and(iii)only
+C (ii) and(iv)only - ANS
+D (iv)only
+GATE CSE 2016 SET-1   Computer Network
+
+Question 25
+MCQ
+| 1 Mark
+Consider different activities related to email.
+
+m1: Send an email from a mail client to a mail server
+m2: Download an email from mailbox server to a mail client
+m3: Checking email in a web browser
+
+Which is the application level protocol used in each activity?
+A m1:HTTP m2:SMTP m3:POP
+B m1:SMTP m2:FTP m3:HTTP 
+C m1: SMTP m2: POP m3: HTTP -ANS
+D m1: POP m2: SMTP m3:IMAP
+GATE CSE 2011   Computer Network
+
+Question 4
+Correct
+MCQ
+| 1 Mark
+Match the following:
+ (P) SMTP     (1) Application layer
+(Q) BGP      (2) Transport layer
+(R) TCP      (3) Data link layer
+(S) PPP      (4) Network layer
+             (5) Physical layer 
+A P - 2 Q - 1 R - 3 S - 5
+B  P - 1 Q - 4 R - 2 S - 3 -ANS
+C P - 1 Q - 4 R - 2 S - 5
+D P - 2 Q - 4 R - 1 S - 3
+GATE CSE 2007   Computer Network
